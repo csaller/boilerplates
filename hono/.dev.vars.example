@@ -1,0 +1,5 @@
+# Copy to .dev.vars for `pnpm dev`. Production values: `wrangler secret put <NAME>`.
+# HS256 secret used to verify bearer tokens (services/auth.ts).
+JWT_SECRET=replace_me
+# Shared key for service-to-service calls and the /internal routes (X-Internal-Key header).
+INTERNAL_KEY=replace_me
