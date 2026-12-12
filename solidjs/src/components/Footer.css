@@ -1,0 +1,31 @@
+.footer {
+  background: var(--hero);
+  color: var(--on-hero-muted);
+  font-size: 0.875rem;
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-16) var(--s-32);
+  padding-block: var(--s-32);
+}
+
+.footer__brand {
+  font-weight: 700;
+  color: var(--on-hero);
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-8) var(--s-24);
+  margin-right: auto;
+}
+
+.footer__nav a:hover {
+  color: var(--on-hero);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

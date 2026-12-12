@@ -1,0 +1,11 @@
+# pnpm v11 reads project settings from this file.
+# Supply-chain hardening: https://pnpm.io/supply-chain-security
+minimumReleaseAge: 1440
+blockExoticSubdeps: true
+dangerouslyAllowAllBuilds: false
+# Dependencies allowed to run install scripts (binaries for the build and the Worker).
+allowBuilds:
+  esbuild: true
+  workerd: true
+  # Pulled in by posthog-js; its postinstall banner is not needed.
+  core-js: false
