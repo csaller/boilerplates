@@ -1,0 +1,10 @@
+# pnpm v11 reads project settings from this file.
+# Dependencies allowed to run install scripts (binaries for local dev and tests).
+allowBuilds:
+  esbuild: true
+  workerd: true
+# Fresh releases that were installed before pnpm's release-age gate passed.
+# Safe to delete once they are older than the gate.
+minimumReleaseAgeExclude:
+  - '@cloudflare/workers-types@5.20261210.1'
+  - hono@5.0.2
