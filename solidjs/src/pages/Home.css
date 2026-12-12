@@ -1,0 +1,40 @@
+.hero {
+  padding-block: var(--s-section);
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-24);
+}
+
+.section {
+  padding-block: var(--s-section);
+}
+.section--sunken {
+  background: var(--surface-sunken);
+}
+
+.section .title {
+  margin-bottom: var(--s-24);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--s-24);
+}
+
+.feature {
+  padding: var(--s-24);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.feature h3 {
+  margin-bottom: var(--s-8);
+}
+.feature p {
+  color: var(--text-muted);
+}

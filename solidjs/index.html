@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- Static metadata is read by crawlers and link previews, which do not run the SPA. -->
+    <title>Your Site</title>
+    <meta name="description" content="A short description of your site." />
+    <meta name="theme-color" content="#0f766e" />
+    <link rel="canonical" href="https://example.com/" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:title" content="Your Site" />
+    <meta property="og:description" content="A short description of your site." />
+    <meta property="og:site_name" content="Your Site" />
+    <!-- Add a 1200x630 image at public/og.png, then enable these:
+    <meta property="og:image" content="https://example.com/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://example.com/og.png" />
+    -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/index.tsx"></script>
+  </body>
+</html>

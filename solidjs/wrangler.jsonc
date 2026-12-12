@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "solidjs-boilerplate",
+  "compatibility_date": "2026-12-01",
+  "send_metrics": false,
+  "observability": {
+    "enabled": true
+  },
+  // `pnpm build` writes the SPA to dist. Unknown paths serve index.html so the client router
+  // can handle them (the NotFound page renders the 404 UI).
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+
+  // Custom domains and a Worker for an API are added here when needed. Examples:
+  // "routes": [{ "pattern": "example.com", "custom_domain": true }],
+  // "main": "worker/index.ts",
+}

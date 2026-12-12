@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+# Build-time config. Copy .env.example.
+.env*
+!.env.example
+.DS_Store
+*.log
